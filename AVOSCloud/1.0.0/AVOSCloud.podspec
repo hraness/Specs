@@ -9,7 +9,7 @@ Pod::Spec.new do |s|
   s.author         = { "Zeng Zhu" => "zzhu@avos.com" }
   s.source         = { :git => "https://github.com/avos/avoscloud-sdk.git" , :tag => '1.0.0'}
   s.source_files   = 'iOS/beta/AVOSCloud.framework/Headers/*.{h}'
-  s.library        = 'AVOSCloud' 'AVOSCloudUI'
+  s.library        = 'AVOSCloud'
   s.requires_arc   = true
   s.frameworks     = 'Foundation'
 end
