@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "SAXyOX"
-  s.version      = "0.0.2"
+  s.version      = "0.0.1"
   s.summary      = "SAXy OX is full-featured XML and JSON marshalling framework for Objective-C."
   s.homepage     = "https://github.com/reaster/saxy"
   s.license      = {
