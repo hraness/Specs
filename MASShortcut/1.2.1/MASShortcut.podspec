@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "MASShortcut"
-  s.version      = "1.1"
+  s.version      = "1.2.1"
   s.summary      = "Modern framework for managing global keyboard shortcuts compatible with Mac App Store."
   s.description  = <<-DESC
                      Some time ago Cocoa developers used a brilliant framework ShortcutRecorder for managing keyboard shortcuts in application preferences. However, it became incompatible with a new plugin architecture of Xcode 4. 
