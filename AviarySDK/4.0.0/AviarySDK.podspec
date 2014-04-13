@@ -15,7 +15,7 @@ Pod::Spec.new do |s|
   s.source           = { :http => "http://scripts.aviary.com/sdk/ios/#{s.version}/Aviary-iOS-SDK.zip" }
   archive_path       = "#{s.name}-#{s.version}/#{s.name}"
   s.resource         = "#{archive_path}/AviarySDKResources.bundle"
-  s.vendored_frameworks = "#{archive_path}/AviarySDKResources.bundle"
+  s.vendored_frameworks = "#{archive_path}/AviarySDK.framework"
   s.frameworks       = 'QuartzCore', 'Accelerate', 'StoreKit', 'CoreData', 'MessageUI', 'OpenGLES'
   s.libraries        = 'z', 'sqlite3'
   s.requires_arc     = true
