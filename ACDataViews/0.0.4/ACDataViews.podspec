@@ -7,6 +7,8 @@ Pod::Spec.new do |s|
   s.author       = { "Dalton Cherry" => "daltoniam@gmail.com" }
   s.source       = { :git => "https://github.com/daltoniam/ACDataViews.git", :tag => '0.0.4' }
   s.osx.deployment_target = '10.7'
+
+  s.source_files = '*.{h,m}'
   s.requires_arc = true
 
   s.subspec 'OutlineView' do |ss|
