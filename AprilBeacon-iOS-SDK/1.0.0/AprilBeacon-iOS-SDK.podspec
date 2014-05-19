@@ -18,4 +18,5 @@ Pod::Spec.new do |s|
       Copyright 2013 AprilBrother LLC, Inc. All rights reserved.
       LICENSE
   }
+  s.deprecated_in_favor_of = 'AprilSDK'
 end
